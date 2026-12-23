@@ -20,7 +20,7 @@ from telebot.apihelper import ApiTelegramException
 # ═════════════════════════════════════════════
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "8959838309:AAGPk1ohRDizLkHDkWI1cAGG_9BFgUxTUhE")
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://amandahare794_db_user:2yi6cO2QLkrETkze@cluster0.h1ey6b5.mongodb.net/")  # TESTING ONLY, final me hata dena
-ADMIN_IDS = [8498419947, 7110890463]
+ADMIN_IDS = [8498419947, 6862525056]
 API_URL = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 DATA_FILE = os.path.join(os.getcwd(), "data.json")
